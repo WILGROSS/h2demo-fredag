@@ -94,9 +94,9 @@ public class BookIntegrationTests {
 
     @Test
     void canFilterBooksByAuthorNationality_SeparateDataset() {
-        var results = bookService.findBooksByNationality("USA");
+        var results = bookService.findBooksByNationality("UK");
 
         assertTrue(results.stream()
-                .allMatch(b -> b.getAuthor().getNationality().equals("USA")));
+                .allMatch(b -> b.getAuthor().getNationality().equals("UK")));
     }
 }
